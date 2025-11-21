@@ -10,6 +10,8 @@ String pswd1 = "";
 // Инициализация пароля значением null
 String pswd2 = null;
 
+// Инициализация пароля значением null
+String pswd3 = null;
 
 // Присвоение пароля в исходном коде
 pswd = "Pa$$word";
@@ -34,3 +36,4 @@ String conn = "Some text";
 if (conn.Equals(null)) {
     // Some code
 }
+
